@@ -1,0 +1,2 @@
+<?php
+require_once __DIR__ . \'/../includes/Auth.php\';\n\n// Logout the user\nauth()->logout();\n\n// Redirect to login page\nheader(\'Location: ../index.php?message=You have been logged out successfully\');\nexit;\n?>

@@ -1,0 +1,82 @@
+/* My College University - Branding Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #ffffff;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Typography */
+h1, h2, h3, h4 { color: #004d40; font-family: 'Georgia', serif; }
+
+/* Navigation & Header */
+nav {
+    background-color: #e8f5e9;
+    padding: 20px;
+    border-bottom: 3px solid #004d40;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: #004d40;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+/* Buttons */
+.btn {
+    background-color: #004d40;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Banners */
+.hero { padding: 60px 20px; text-align: center; background: #f1f8e9; }
+.stats-banner { 
+    background-color: #004d40 !important; 
+    color: white; 
+    padding: 40px; 
+    display: flex; 
+    justify-content: space-around; 
+    text-align: center;
+}
+
+/* Footer */
+.site-footer { 
+    background-color: #004d40 !important; 
+    color: white; 
+    padding: 40px 20px; 
+    margin-top: 50px; 
+}
+.footer-container { display: flex; justify-content: space-around; }
+.footer-section h4 { color: #ffffff; border-bottom: 1px solid #e8f5e9; padding-bottom: 10px; }
+.footer-section ul { list-style: none; padding: 0; }
+.footer-section ul li a { color: #e8f5e9; text-decoration: none; }
+.footer-bottom { text-align: center; margin-top: 20px; font-size: 0.8em; }
+
+/* Dashboard Container */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+}
+.sidebar { width: 250px; background: #e8f5e9; padding: 20px; }
+.sidebar ul { list-style: none; }
+.sidebar a { display: block; padding: 10px; color: #004d40; text-decoration: none; }
+.sidebar a.active { background: #004d40; color: white; }
+.content { flex: 1; }

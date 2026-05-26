@@ -1,0 +1,122 @@
+/* Faculty Dashboard Styles */
+
+.current-courses-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.current-courses-section h2 {
+    color: #2c3e50;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.courses-container {
+    display: grid;
+    gap: 20px;
+}
+
+.course-faculty-card {
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    padding: 20px;
+    transition: all 0.3s ease;
+    background: #fafbfc;
+}
+
+.course-faculty-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-color: #3498db;
+}
+
+.course-faculty-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.course-faculty-code {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2c3e50;
+    background: #ecf0f1;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.course-faculty-enrollment {
+    background: #3498db;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.course-faculty-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.course-faculty-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    font-size: 14px;
+    color: #7f8c8d;
+    margin-bottom: 15px;
+}
+
+.course-faculty-detail {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.course-faculty-detail strong {
+    color: #2c3e50;
+}
+
+.course-faculty-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e1e5e9;
+}
+
+.btn-faculty-action {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-view-roster {
+    background: #3498db;
+    color: white;
+}
+
+.btn-view-roster:hover {
+    background: #2980b9;
+}
+
+.btn-enter-grades {
+    background: #27ae60;
+    color: white;
+}
+
+.btn-enter-grades:hover {
+    background: #229954;
+}
